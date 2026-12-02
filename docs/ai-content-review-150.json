@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09T12:29:52.999Z",
+  "generatedAt": "2026-12-02T17:18:38.166Z",
   "batch": "ai-guarded-150-20260929",
   "checkType": "automated-structural-validation",
   "disclosure": "Esta execução verifica estrutura, integridade e sobreposição textual. A revisão factual por pessoa identificada permanece pendente em cada artigo e exige conferência das afirmações nas fontes.",
@@ -222,9 +222,9 @@
     },
     {
       "slug": "central-atendimento-whatsapp-multiequipe",
-      "title": "Central de atendimento WhatsApp: filas, equipes e contexto",
+      "title": "Multiatendimento WhatsApp: como organizar filas e transferir conversas",
       "category": "ChatBô e atendimento",
-      "words": 662,
+      "words": 687,
       "sections": 5,
       "paragraphs": 10,
       "sources": 2,
@@ -848,9 +848,9 @@
     },
     {
       "slug": "integracao-legado-modernizacao-incremental",
-      "title": "Integração com sistemas legados: como modernizar por etapas sem reescrever a operação inteira",
+      "title": "Modernização de sistemas legados: como migrar por etapas sem parar a operação",
       "category": "Integrações com CRM, ERP e APIs",
-      "words": 2873,
+      "words": 2880,
       "sections": 20,
       "paragraphs": 41,
       "sources": 4,

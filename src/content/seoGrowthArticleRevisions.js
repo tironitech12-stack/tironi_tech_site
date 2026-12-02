@@ -32,7 +32,10 @@ export const seoGrowthArticleRevisions = {
     sources: [metaDevelopers, metaApi, metaPlatform],
   },
   'central-atendimento-whatsapp-multiequipe': {
-    updated,
+    updated: '2026-12-02',
+    title: 'Multiatendimento WhatsApp: como organizar filas e transferir conversas',
+    intro: 'No multiatendimento WhatsApp, dois atendentes podem ver a mesma fila. Quando Ana assume um orçamento, a conversa mostra seu nome como responsável. Bruno consulta o resumo e resolve uma dúvida de estoque sem enviar uma segunda resposta ao cliente. Se Ana precisar transferir o atendimento, um CRM integrado com WhatsApp pode registrar o pedido, a resposta já enviada e a próxima ação. Bruno assume a conversa antes de responder. No teste de aceite, peça aos dois que tentem assumir o mesmo contato ao mesmo tempo e confirme que a troca de responsável fica registrada.',
+    primaryGuide: { href: '/agente-ia-whatsapp', label: 'Veja como implantar um agente de IA para WhatsApp', description: 'Se a triagem começar com um agente de IA, teste se o resumo e a responsabilidade chegam à fila humana.' },
     takeaways: ['Defina um responsável ativo por conversa, mesmo quando mais de uma área participa.', 'Transfira intenção, resumo e compromisso, sem obrigar o cliente a repetir tudo.', 'Meça tempo sem responsável e transferências devolvidas, além do volume respondido.'],
     sections: [
       { heading: 'Separe responsável da conversa e executor da tarefa', paragraphs: ['Imagine uma solicitação fictícia com orçamento e dúvida de cobrança. Vendas pode continuar responsável pela conversa, enquanto o financeiro recebe uma tarefa vinculada. O registro deve mostrar quem responde ao cliente e quem resolve a pendência financeira; duas áreas envolvidas não exigem duas respostas simultâneas.', 'Use estados simples: aguardando triagem, em atendimento, aguardando área interna, aguardando cliente e concluída. Cada mudança precisa de responsável e motivo. Uma conversa sem dono não deve parecer atendida apenas porque recebeu uma resposta automática.'] },
@@ -69,7 +72,8 @@ export const seoGrowthArticleRevisions = {
     sources: [],
   },
   'reconciliacao-dados-entre-sistemas': {
-    updated,
+    updated: '2026-12-02',
+    primaryGuide: { href: '/integracao-de-sistemas', label: 'Veja como validar a integração de sistemas via API', description: 'Exemplo fictício: o pedido P-417 aparece como aprovado por R$ 1.250 no CRM e por R$ 1.180 no ERP. Antes de corrigir, confira a chave do pedido, compare os horários e confirme qual sistema define desconto e frete. Registre a diferença e só reabra o envio quando souber se houve erro de mapeamento ou se uma atualização ainda está em trânsito. Depois, consulte os dois registros para comprovar que os valores batem e que o ERP manteve um único pedido.' },
     intro: 'Reconciliação de dados é a comparação controlada de registros entre sistemas para identificar o que falta, diverge ou está duplicado. Comece definindo a chave de correspondência, a janela de comparação e qual sistema é referência para cada campo. Um pedido pode existir no e-commerce e ainda não ter sido registrado no ERP; reenviar tudo sem analisar a diferença pode criar uma duplicação. O exemplo deste guia usa dados fictícios e propõe um processo verificável de correção.',
     takeaways: ['Compare registros pela mesma chave e pelo mesmo momento de referência.', 'Classifique diferenças antes de corrigir ou reenviar dados.', 'Registre a correção e repita a comparação para confirmar o resultado.'],
     sections: [

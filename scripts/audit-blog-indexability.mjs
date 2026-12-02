@@ -1,6 +1,6 @@
 import { homeBuyingQuestions, homeServicePaths, homeServices } from '../src/content/homeServices.js';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { blogArticles, blogCategories, coreBlogArticles } from '../src/content/blogArticles.js';
 import { getArticleLocales, getBlogArticlesForLocale } from '../src/content/localizedBlogArticles.js';
@@ -75,6 +75,19 @@ for (const [url, date] of sitemapDates) {
   assert(/^\d{4}-\d{2}-\d{2}$/.test(date) && !Number.isNaN(Date.parse(date)), `Invalid lastmod: ${url}`);
   assert(date <= new Date().toISOString().slice(0, 10), `Future lastmod: ${url}`);
   assert(!new URL(url).search && !new URL(url).hash, `Noncanonical sitemap parameters: ${url}`);
+}
+const htmlFiles = (await readdir(root, { recursive: true })).filter((file) => file.endsWith('.html'));
+let checkedCanonicalPages = 0;
+for (const file of htmlFiles) {
+  const html = await read(file);
+  if (/<meta name="robots" content="[^"]*\bnoindex\b/i.test(html)) continue;
+  const path = file.replaceAll('\\', '/').replace(/(?:^|\/)index\.html$|\.html$/g, '');
+  const url = new URL(`/${path}`, origin).href;
+  const canonical = html.match(/<link rel="canonical" href="([^"]+)">/)?.[1];
+  assert(canonical, `Missing canonical in generated page: ${file}`);
+  if (canonical !== url) continue;
+  assert(sitemapUrls.has(url), `Indexable page missing from sitemap: ${url}`);
+  checkedCanonicalPages += 1;
 }
 let checked = 0;
 for (const locale of ['pt', 'en', 'es']) {
@@ -299,4 +312,4 @@ for (const redirect of hosting.redirects || []) {
   const pattern = '^' + redirect.source.split('/').map((segment) => segment.startsWith(':') ? '[^/]+' : segment.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('/') + '$';
   for (const url of sitemapUrls) assert(!new RegExp(pattern).test(new URL(url).pathname), `Redirected URL in sitemap: ${url}`);
 }
-console.log(JSON.stringify({ checkedArticlePages: checked, sitemapType: 'urlset', sitemapUrls: sitemapUrls.size, localizedUrls: localizedCounts, status: 'passed' }, null, 2));
+console.log(JSON.stringify({ checkedArticlePages: checked, checkedCanonicalPages, sitemapType: 'urlset', sitemapUrls: sitemapUrls.size, localizedUrls: localizedCounts, status: 'passed' }, null, 2));

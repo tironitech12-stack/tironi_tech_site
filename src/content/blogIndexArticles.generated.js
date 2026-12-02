@@ -300,7 +300,7 @@ export const blogIndexArticles = {
       "description": "IA para vendas: 15 aplicações ligadas a conversão, velocidade e margem. Guia aprofundado com diagnóstico, decisões, implantação, métricas, riscos e próximos passos para empresas.",
       "category": "Vendas e crescimento",
       "date": null,
-      "updated": "2026-09-22",
+      "updated": "2026-11-27",
       "readTime": "6 min de leitura",
       "featured": true,
       "keywords": [
@@ -968,6 +968,23 @@ export const blogIndexArticles = {
       ]
     },
     {
+      "slug": "central-atendimento-whatsapp-multiequipe",
+      "title": "Multiatendimento WhatsApp: como organizar filas e transferir conversas",
+      "description": "Organize vendas, suporte e financeiro no WhatsApp com filas, responsáveis, regras de transferência e contexto preservado entre equipes.",
+      "category": "ChatBô e atendimento",
+      "date": "2026-09-29",
+      "updated": "2026-12-02",
+      "readTime": "4 min de leitura",
+      "featured": true,
+      "keywords": [
+        "central de atendimento no whatsapp para várias equipes",
+        "central de atendimento WhatsApp",
+        "automação de atendimento",
+        "ChatBô",
+        "Tironi Tech"
+      ]
+    },
+    {
       "slug": "como-atender-compra-presentes-empresariais-whatsapp-com-aprovacao",
       "title": "Como atender uma compra de presentes empresariais pelo WhatsApp com quantidades e aprovação claras",
       "description": "Organize finalidade, composição, personalização e entrega de presentes corporativos sem confundir uma preferência inicial com aprovação do pedido.",
@@ -981,23 +998,6 @@ export const blogIndexArticles = {
         "compra corporativa de presentes",
         "aprovação de personalização",
         "venda consultiva WhatsApp"
-      ]
-    },
-    {
-      "slug": "central-atendimento-whatsapp-multiequipe",
-      "title": "Central de atendimento WhatsApp: filas, equipes e contexto",
-      "description": "Organize vendas, suporte e financeiro no WhatsApp com filas, responsáveis, regras de transferência e contexto preservado entre equipes.",
-      "category": "ChatBô e atendimento",
-      "date": "2026-09-29",
-      "updated": "2026-10-29",
-      "readTime": "4 min de leitura",
-      "featured": true,
-      "keywords": [
-        "central de atendimento no whatsapp para várias equipes",
-        "central de atendimento WhatsApp",
-        "automação de atendimento",
-        "ChatBô",
-        "Tironi Tech"
       ]
     },
     {

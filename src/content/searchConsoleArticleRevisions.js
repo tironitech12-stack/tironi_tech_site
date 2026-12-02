@@ -95,6 +95,23 @@ const previousSearchConsoleArticleRevisions = {
 
 export const searchConsoleArticleRevisions = {
   ...previousSearchConsoleArticleRevisions,
+  'integracao-legado-modernizacao-incremental': {
+    ...previousSearchConsoleArticleRevisions['integracao-legado-modernizacao-incremental'],
+    updated: '2026-12-02',
+    title: 'Modernização de sistemas legados: como migrar por etapas sem parar a operação',
+    intro: 'Na modernização de sistemas legados, comece por um fluxo que a equipe consiga isolar e medir, como a consulta de pedidos já aprovados. Mantenha faturamento e conciliação no sistema atual até entender suas dependências. Valide a mudança com uma amostra de pedidos normais e com exceções, comparando valores, status e horários nos dois caminhos. Antes de liberar o novo fluxo, ensaie a volta ao caminho anterior e confira como recuperar registros criados durante o teste. Documente quem pode acionar a reversão e qual divergência exige interromper a implantação.',
+    primaryGuide: { href: '/software-sob-medida', label: 'Avalie o desenvolvimento de software sob medida', description: 'Se a primeira etapa exige um sistema ou componente novo, veja como delimitar a entrega e combinar os critérios de aceite.' },
+  },
+  'avaliar-fornecedor-ia-e-software-evidencias': {
+    ...previousSearchConsoleArticleRevisions['avaliar-fornecedor-ia-e-software-evidencias'],
+    updated: '2026-12-02',
+    primaryGuide: { href: '/como-a-tironi-tech-atua', label: 'Como a Tironi Tech atua do diagnóstico à implantação', description: 'Compare o diagnóstico, a demonstração e as evidências para aprovar a primeira entrega.' },
+  },
+  'criterios-aceite-software-exemplos': {
+    ...previousSearchConsoleArticleRevisions['criterios-aceite-software-exemplos'],
+    updated: '2026-12-02',
+    primaryGuide: { href: '/como-a-tironi-tech-atua', label: 'Como a Tironi Tech define o escopo da primeira entrega', description: 'Veja como escolher o projeto e usar os critérios de aceite para aprovar o escopo.' },
+  },
   ...Object.fromEntries(Object.entries(seoGrowthArticleRevisions).map(([slug, revision]) => [
     slug,
     {

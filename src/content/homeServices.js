@@ -12,7 +12,7 @@ export const homeServices = {
     ],
     question: 'Qual processo você precisa melhorar?',
     contact: 'Descrever meu projeto',
-    guide: 'Como escolher a solução para sua empresa',
+    guide: 'Como a Tironi Tech atua: escolha a solução para sua empresa',
   },
   en: {
     title: 'What Tironi Tech does',
